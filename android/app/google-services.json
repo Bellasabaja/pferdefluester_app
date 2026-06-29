@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "428358725763",
+    "project_id": "pferdefluester-app",
+    "storage_bucket": "pferdefluester-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:428358725763:android:a2de3326a8af5dfeb1abb6",
+        "android_client_info": {
+          "package_name": "com.birgit.pferdefluester_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWXfkfbhIeLDeLFaigfdXT5S4wYgIEeaA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:428358725763:android:5e727574bab7dbfbb1abb6",
+        "android_client_info": {
+          "package_name": "com.example.pferdefluester_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWXfkfbhIeLDeLFaigfdXT5S4wYgIEeaA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
